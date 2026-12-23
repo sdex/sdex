@@ -3,9 +3,9 @@
 ### Hi there 👋
 ### My name is Yurii.
 
-I'm a professional software developer with over a decade of experience developing native Android applications. 
+I'm a professional software developer with 15+ years of experience building native Android apps. 
 
-Tech: Kotlin, Java, Compose, Jetpack, Firebase, MVVM
+Tech: Kotlin, Compose
 
 LinkedIn: https://www.linkedin.com/in/ymysochenko/ \
 Contact: https://sdex.dev/contact
